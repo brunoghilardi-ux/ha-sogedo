@@ -1,0 +1,37 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "SOGEDO account",
+        "description": "Credentials for mon-compte.sogedo.fr. A remotely-read (télérelevé) meter is needed for daily data.",
+        "data": {
+          "email": "Email",
+          "password": "Password"
+        }
+      },
+      "subscription": {
+        "title": "Choose contract",
+        "description": "Several open contracts are linked to this account. Pick the meter to track.",
+        "data": {
+          "subscription_id": "Contract"
+        }
+      },
+      "reauth_confirm": {
+        "title": "SOGEDO re-authentication",
+        "description": "The password for {email} was rejected. Enter the current password.",
+        "data": {
+          "password": "Password"
+        }
+      }
+    },
+    "error": {
+      "invalid_auth": "Email or password rejected by SOGEDO.",
+      "cannot_connect": "Cannot reach the SOGEDO portal. Try again later."
+    },
+    "abort": {
+      "already_configured": "This contract is already configured.",
+      "no_subscription": "No open contract (or all already configured).",
+      "reauth_successful": "Re-authentication successful."
+    }
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Compte SOGEDO",
+        "description": "Identifiants de votre agence en ligne mon-compte.sogedo.fr. Votre compteur doit être télérelevé pour obtenir des données quotidiennes.",
+        "data": {
+          "email": "Adresse e-mail",
+          "password": "Mot de passe"
+        }
+      },
+      "subscription": {
+        "title": "Choix du contrat",
+        "description": "Plusieurs contrats ouverts sont rattachés à ce compte. Choisissez le compteur à suivre (vous pourrez ajouter l'autre ensuite).",
+        "data": {
+          "subscription_id": "Contrat"
+        }
+      },
+      "reauth_confirm": {
+        "title": "Reconnexion SOGEDO",
+        "description": "Le mot de passe de {email} a été refusé. Saisissez le mot de passe actuel.",
+        "data": {
+          "password": "Mot de passe"
+        }
+      }
+    },
+    "error": {
+      "invalid_auth": "Adresse e-mail ou mot de passe refusé par SOGEDO.",
+      "cannot_connect": "Impossible de joindre le portail SOGEDO. Réessayez plus tard."
+    },
+    "abort": {
+      "already_configured": "Ce contrat est déjà configuré.",
+      "no_subscription": "Aucun contrat ouvert (ou tous sont déjà configurés).",
+      "reauth_successful": "Reconnexion réussie."
+    }
+  }
+}

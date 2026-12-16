@@ -1,0 +1,8 @@
+{
+  "name": "SOGEDO – Consommation d'eau",
+  "homeassistant": "2025.4.0",
+  "country": [
+    "FR"
+  ],
+  "render_readme": true
+}

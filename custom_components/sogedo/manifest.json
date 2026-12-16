@@ -1,0 +1,17 @@
+{
+  "domain": "sogedo",
+  "name": "SOGEDO – Consommation d'eau",
+  "codeowners": [
+    "@brunoghilardi-ux"
+  ],
+  "config_flow": true,
+  "dependencies": [
+    "recorder"
+  ],
+  "documentation": "https://github.com/brunoghilardi-ux/ha-sogedo",
+  "integration_type": "service",
+  "iot_class": "cloud_polling",
+  "issue_tracker": "https://github.com/brunoghilardi-ux/ha-sogedo/issues",
+  "requirements": [],
+  "version": "1.0.0"
+}
